@@ -12,7 +12,7 @@
 |:-------:|:-------:|:---------:|:--------:|:---------:|:--------:|:----:|
 | OS X | 10.11.3 |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)||
 | Ubuntu | 15.10 |![](http://t.cn/RqQ0RXm)||![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)| TBD |
-| openSUSE KDE | ||||[@mengzyou](https://github.com/mengzyou)||
+| openSUSE KDE |42.1 |![](http://t.cn/RqQ0RXm)|[#160](https://github.com/geeeeeeeeek/electronic-wechat/issues/160)||[@mengzyou](https://github.com/mengzyou)||
 
 
  - [0] 如果该项没有问题，请用 ![](http://t.cn/RqQ0RXm) 标注；否则，请用 issue 外链标注(如 [#169](https://github.com/geeeeeeeeek/electronic-wechat/issues/169) )
