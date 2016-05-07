@@ -9,10 +9,11 @@
 #### 操作系统支持矩阵
 
 | 操作系统 | 验证版本 | 项目部署[1] |原生支持[2] | 功能支持[3] | 维护者[4] | 备注 |
-|:-------:|:-------:|:---------:|:--------:|:---------:|:--------:|:----:|
+|:-------:|:-------:|:---------:|:--------:|:---------:|:--------:|----|
 | OS X | 10.11.3 |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)||
 | Ubuntu | 15.10 |![](http://t.cn/RqQ0RXm)||![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)| TBD |
 | openSUSE KDE |42.1 |![](http://t.cn/RqQ0RXm)|[#160](https://github.com/geeeeeeeeek/electronic-wechat/issues/160)||[@mengzyou](https://github.com/mengzyou)||
+| Arch Linux<br>([electronic-wechat-git](https://aur.archlinux.org/packages/electronic-wechat-git/)) |2016/05/07|![](http://t.cn/RqQ0RXm)||![](http://t.cn/RqQ0RXm)|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)|<ul><li>*验证版本* 所填写的是维护者最近打包测试的日期</li><li>*原生支持* 中 消息通知 尚未测试</li></ul>|
 
 
  - [0] 如果该项没有问题，请用 ![](http://t.cn/RqQ0RXm) 标注；否则，请用 issue 外链标注(如 [#169](https://github.com/geeeeeeeeek/electronic-wechat/issues/169) )
