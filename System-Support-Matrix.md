@@ -12,7 +12,7 @@
 |:-------:|:-------:|:---------:|:--------:|:---------:|:--------:|
 | OS X | 10.11.3 |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|
 | Ubuntu | 15.10 |![](http://t.cn/RqQ0RXm)||![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|
-| openSUSE KDE |42.1 |![](http://t.cn/RqQ0RXm)|[#160](https://github.com/geeeeeeeeek/electronic-wechat/issues/160)||[@mengzyou](https://github.com/mengzyou)|
+| openSUSE KDE |42.1 |![](http://t.cn/RqQ0RXm)|[#160](https://github.com/geeeeeeeeek/electronic-wechat/issues/160),[#182](https://github.com/geeeeeeeeek/electronic-wechat/issues/182)||[@mengzyou](https://github.com/mengzyou)|
 | Arch Linux |*|![](http://t.cn/RqQ0RXm)||![](http://t.cn/RqQ0RXm)|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)|
 
 #### 社区贡献的安装包
