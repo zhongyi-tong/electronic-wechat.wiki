@@ -13,7 +13,7 @@
 | OS X | 10.11.3 |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|
 | Ubuntu | 15.10 |![](http://t.cn/RqQ0RXm)||![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|
 | openSUSE KDE |42.1 |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@mengzyou](https://github.com/mengzyou)|
-| Arch Linux |*|![](http://t.cn/RqQ0RXm)||![](http://t.cn/RqQ0RXm)|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)|
+| Arch Linux |*|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)|
 
 #### 社区贡献的安装包
 这些包可以方便你通过熟悉的命令行工具下载 Electronic WeChat：
