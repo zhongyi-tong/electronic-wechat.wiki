@@ -12,6 +12,7 @@
 |:-------:|:-------:|:---------:|:--------:|:---------:|:--------:|
 | OS X | 10.11.3 |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|
 | Ubuntu | 15.10 |![](http://t.cn/RqQ0RXm)||![](http://t.cn/RqQ0RXm)|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|
+| [Fedora](https://github.com/FZUG/repo/wiki/%E6%B7%BB%E5%8A%A0-FZUG-%E6%BA%90) | 23/24 |  |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@1dot75cm](https://github.com/1dot75cm)|
 | openSUSE KDE |42.1 |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@mengzyou](https://github.com/mengzyou)|
 | Arch Linux |*|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)|
 
@@ -22,7 +23,6 @@
 |:-------:|:------:|:--------:|-----|------|
 | AUR | 最新一次提交 | [@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan) |[electronic-wechat-git](https://aur.archlinux.org/packages/electronic-wechat-git/)| 2016/05/20 更新 |
 | AUR | Release 1.3.0 | [@hexchain](https://aur.archlinux.org/account/hexchain) |[electronic-wechat](https://aur.archlinux.org/packages/electronic-wechat/)| 稳定版本 |
-| RPM | Release 1.1.1 |[@1dot75cm](https://github.com/1dot75cm)|[wechat-1.1.1-1](https://repo.fdzh.org/FZUG/free/23/x86_64/wechat-1.1.1-1.git6704050.fc23.noarch.rpm)|旧版本|
 | NPM | Tag 1.2.1 |[@geeeeeeeeek](https://github.com/geeeeeeeeek)| [electronic-wechat](https://www.npmjs.com/package/electronic-wechat)|未发布版本|
 
  - [0] 如果该项没有问题，请用 ![](http://t.cn/RqQ0RXm) 标注；否则，请用 issue 外链标注(如 [#169](https://github.com/geeeeeeeeek/electronic-wechat/issues/169) )
