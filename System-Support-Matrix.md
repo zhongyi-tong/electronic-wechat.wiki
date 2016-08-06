@@ -21,7 +21,7 @@
 
 | 软件仓库 | 官方版本 | 维护者[4] | 下载链接 | 备注 |
 |:-------:|:------:|:--------:|-----|------|
-| AUR | 最新一次提交 | [@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan) |[electronic-wechat-git](https://aur.archlinux.org/packages/electronic-wechat-git/)| 2016/05/20 更新 |
+| AUR | 最新一次提交 | [@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan) |[electronic-wechat-git](https://aur.archlinux.org/packages/electronic-wechat-git/)| 2016/08/06 更新 |
 | AUR | Release 1.3.0 | [@hexchain](https://aur.archlinux.org/account/hexchain) |[electronic-wechat](https://aur.archlinux.org/packages/electronic-wechat/)| 稳定版本 |
 | NPM | Tag 1.2.1 |[@geeeeeeeeek](https://github.com/geeeeeeeeek)| [electronic-wechat](https://www.npmjs.com/package/electronic-wechat)|未发布版本|
 
