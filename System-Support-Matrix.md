@@ -15,6 +15,7 @@
 | [Fedora](https://github.com/FZUG/repo/wiki/%E6%B7%BB%E5%8A%A0-FZUG-%E6%BA%90) | 23/24 |  |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@1dot75cm](https://github.com/1dot75cm)|
 | openSUSE KDE |42.1 |![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@mengzyou](https://github.com/mengzyou)|
 | Arch Linux |*|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)|
+| gentoo Linux |*|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|![](http://t.cn/RqQ0RXm)|[@kmyuan2006](https://github.com/kmyuan2006)|
 
 #### 社区贡献的安装包
 这些包可以方便你通过熟悉的命令行工具下载 Electronic WeChat：
