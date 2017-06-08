@@ -8,14 +8,14 @@
 
 #### 操作系统支持矩阵
 
-| 操作系统 | 验证版本 | 项目部署[1] |原生支持[2] | 功能支持[3] | 维护者[4] |
-|:-------:|:-------:|:---------:|:--------:|:---------:|:--------:|
-| OS X | 10.11.3 |✔|✔|✔|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|
-| Ubuntu | 16.04.1 |✔|✔(KDE Plasma)|✔|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|
-| [Fedora](https://github.com/FZUG/repo/wiki/%E6%B7%BB%E5%8A%A0-FZUG-%E6%BA%90) | 23/24 |  |✔|✔|[@1dot75cm](https://github.com/1dot75cm)|
-| openSUSE KDE |42.1 |✔|✔|✔|[@mengzyou](https://github.com/mengzyou)|
-| Arch Linux |*|✔|✔|✔|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)|
-| Gentoo Linux |*|✔|✔|✔|[@kmyuan2006](https://github.com/kmyuan2006)|
+| 操作系统 | 验证版本 | 项目部署[1] |原生支持[2] | 功能支持[3] | 维护者[4] | 备注 |
+|:-------:|:-------:|:---------:|:--------:|:---------:|:--------:|:--------:|
+| OS X | 10.11.3 |✔|✔|✔|[@geeeeeeeeek](https://github.com/geeeeeeeeek)||
+| Ubuntu | 16.04.1 |✔|✔(KDE Plasma)|✔|[@geeeeeeeeek](https://github.com/geeeeeeeeek)||
+| [Fedora](https://github.com/FZUG/repo/wiki/%E6%B7%BB%E5%8A%A0-FZUG-%E6%BA%90) | 23/24 |  |✔|✔|[@1dot75cm](https://github.com/1dot75cm)||
+| openSUSE KDE |42.1 |✔|✔|✔|[@mengzyou](https://github.com/mengzyou)||
+| Arch Linux |*|✔|✔|✔|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)||
+| Gentoo Linux |*|✔|✔|✔|[@kmyuan2006](https://github.com/kmyuan2006)||
 
 #### 社区贡献的安装包
 这些包可以方便你通过熟悉的命令行工具下载 Electronic WeChat：
