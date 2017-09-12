@@ -13,7 +13,7 @@
 | OS X | 10.11.3 |✔|✔|✔|[@geeeeeeeeek](https://github.com/geeeeeeeeek)||
 | Ubuntu | 16.04.1 |✔|✔(KDE Plasma)|✔|[@geeeeeeeeek](https://github.com/geeeeeeeeek)|use [latest](https://nodejs.org/en/download/package-manager/) nodejs |
 | [Fedora](https://github.com/FZUG/repo/wiki/%E6%B7%BB%E5%8A%A0-FZUG-%E6%BA%90) | 23/24 |  |✔|✔|[@1dot75cm](https://github.com/1dot75cm)||
-| openSUSE KDE |42.1 |✔|✔|✔|[@mengzyou](https://github.com/mengzyou)||
+| openSUSE KDE |42.1/42.2/42.3 |✔|✔|✔|[@mengzyou](https://github.com/mengzyou)||
 | Arch Linux |*|✔|✔|✔|[@wenLiangcan](https://aur.archlinux.org/account/wenLiangcan)||
 | Gentoo Linux |*|✔|✔|✔|[@kmyuan2006](https://github.com/kmyuan2006)||
 
